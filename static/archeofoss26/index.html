@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArcheoFOSS 2026 slides · Marco Montanari</title>
+<meta name="description" content="Slides of the four talks by Marco Montanari (Open History Map, Università di Bologna) at ArcheoFOSS 2026, Bologna.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Karla:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --paper: oklch(96% 0.012 80);
+    --paper-stain: oklch(93% 0.018 75);
+    --ink: oklch(22% 0.025 60);
+    --ink-faded: oklch(40% 0.030 60);
+    --ink-quiet: oklch(50% 0.025 65);
+    --hairline: oklch(72% 0.020 70);
+    --cinnabar: oklch(48% 0.180 30);
+    --serif: 'Eczar', 'Iowan Old Style', Georgia, serif;
+    --sans: 'Karla', 'Helvetica Neue', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: oklch(20% 0.015 60);
+      --paper-stain: oklch(25% 0.018 60);
+      --ink: oklch(92% 0.015 80);
+      --ink-faded: oklch(80% 0.020 75);
+      --ink-quiet: oklch(68% 0.020 70);
+      --hairline: oklch(40% 0.020 65);
+      --cinnabar: oklch(70% 0.140 35);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.55 var(--sans); }
+  main { max-width: 52rem; margin: 0 auto; padding: 4rem 1rem 5rem; }
+  .eyebrow { font: 500 0.8125rem/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--cinnabar); margin: 0 0 0.75rem; }
+  h1 { font: 700 clamp(2.2rem, 6vw, 3.2rem)/1.05 var(--serif); margin: 0 0 1rem; letter-spacing: -0.01em; }
+  .lede { color: var(--ink-faded); max-width: 40rem; margin: 0 0 3rem; }
+  ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hairline); }
+  li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.5rem 1.5rem; padding: 1.5rem 0; border-bottom: 1px solid var(--hairline); }
+  .when { font: 500 0.875rem/1.5 var(--mono); color: var(--ink-quiet); }
+  .when b { display: block; color: var(--ink); font-weight: 500; }
+  h2 { font: 600 1.375rem/1.25 var(--serif); margin: 0 0 0.35rem; }
+  h2 a { color: var(--ink); text-decoration: none; }
+  h2 a:hover { color: var(--cinnabar); }
+  .panel { color: var(--ink-faded); font-size: 0.9375rem; margin: 0 0 0.75rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font: 400 0.875rem/1.5 var(--mono); }
+  .links a { color: var(--cinnabar); }
+  footer { margin-top: 3rem; color: var(--ink-quiet); font-size: 0.9375rem; }
+  footer a { color: inherit; }
+  @media (max-width: 36rem) { li { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">ArcheoFOSS XX · Bologna · 30 Nov – 1 Dec 2026</p>
+  <h1>Slides of four talks</h1>
+  <p class="lede">Marco Montanari · Open History Map · Università di Bologna. Each talk is a PDF named as the conference programme asks; all rooms are Aula Prodi.</p>
+  <ol>
+    <li>
+      <p class="when"><b>Mon 30 Nov</b>11:35–11:50</p>
+      <div>
+        <h2><a href="20261130_1135_Montanari_HarrisMCP.pdf">Accountable, not fluent: harris-mcp, an open Model Context Protocol server for LLM-assisted reading of Harris matrices</a></h2>
+        <p class="panel">Artificial Intelligence in Archaeological Research</p>
+        <p class="links"><a href="20261130_1135_Montanari_HarrisMCP.pdf">PDF · 18 slides</a><a href="https://www.openhistorymap.org/harris-mcp/">harris-mcp</a><a href="https://www.openhistorymap.org/strata/">Strata</a></p>
+      </div>
+    </li>
+    <li>
+      <p class="when"><b>Mon 30 Nov</b>14:05–14:20</p>
+      <div>
+        <h2><a href="20261130_1405_Montanari_OntoRAG.pdf">The repository is the database: OntoRAG, ontology-governed retrieval over archaeological narrative sources</a></h2>
+        <p class="panel">From Fragmented Data to Interoperable Knowledge</p>
+        <p class="links"><a href="20261130_1405_Montanari_OntoRAG.pdf">PDF · 19 slides</a><a href="https://ontorag.org/">ontorag.org</a><a href="https://hub.ontorag.org/">OntoRAG Hub</a></p>
+      </div>
+    </li>
+    <li>
+      <p class="when"><b>Tue 1 Dec</b>15:20–15:35</p>
+      <div>
+        <h2><a href="20261201_1520_Montanari_ArchaeoPro.pdf">Archaeo.pro: an open, offline-first toolchain for the sorveglianza archeologica, with the archive owned by the archaeologist</a></h2>
+        <p class="panel">FOSS beyond research: open-source solutions in production</p>
+        <p class="links"><a href="20261201_1520_Montanari_ArchaeoPro.pdf">PDF · 16 slides</a><a href="https://www.archaeo.pro/">www.archaeo.pro</a></p>
+      </div>
+    </li>
+    <li>
+      <p class="when"><b>Tue 1 Dec</b>17:05–17:20</p>
+      <div>
+        <h2><a href="20261201_1705_Montanari_GeoContext.pdf">Publishing an excavation archive without a server: GeoContext and GeoContext Storybook</a></h2>
+        <p class="panel">From Fieldwork to Dissemination through FLOSS and FLOSH</p>
+        <p class="links"><a href="20261201_1705_Montanari_GeoContext.pdf">PDF · 16 slides</a><a href="https://github.com/ohm-geocontext">GeoContext</a></p>
+      </div>
+    </li>
+  </ol>
+  <footer>Programme: <a href="https://www.archeofoss.org/2026/programme">archeofoss.org/2026/programme</a> · <a href="/">ingmmo.com</a></footer>
+</main>
+</body>
+</html>
