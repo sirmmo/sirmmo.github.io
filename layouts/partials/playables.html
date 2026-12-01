@@ -2,7 +2,7 @@
      I play). Content is data/playables.json; `play` overrides `url` for the
      Play link when a game's landing page and its play page differ. */}}
 <ol class="plays">
-  {{ range .Site.Data.playables.list }}
+  {{ range hugo.Data.playables.list }}
     {{ $g := . }}
     {{ $play := .play | default .url }}
     <li class="play">

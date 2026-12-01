@@ -1,5 +1,5 @@
 <div class="formerly">
-  {{ range $i, $p := .Site.Data.projects.list_past }}
+  {{ range $i, $p := hugo.Data.projects.list_past }}
     {{ if $p.url }}<a href="{{ $p.url }}" target="_blank" rel="noopener">{{ $p.title }}</a>{{ else }}<span>{{ $p.title }}</span>{{ end }}
   {{ end }}
 </div>

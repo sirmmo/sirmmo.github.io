@@ -4,7 +4,7 @@
        {{ partial "annex-pointer.html" (dict "Site" .Site "id" "projects") }}
      Copy lives in data/annexes.json. */}}
 {{ $id := .id }}
-{{ range where .Site.Data.annexes.list "id" $id }}
+{{ range where hugo.Data.annexes.list "id" $id }}
 <p class="annex-pointer">
   {{ with .pointer }}{{ . }} {{ end }}<a href="{{ .href }}"{{ with .title }} title="{{ . }}"{{ end }}>{{ .pointer_link | default .label }}<span class="annex-pointer__arrow" aria-hidden="true">→</span></a>{{ with .pointer }}.{{ end }}
 </p>

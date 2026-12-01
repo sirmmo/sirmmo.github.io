@@ -1,7 +1,7 @@
 <div class="marg marg--wide">
-  <h3 class="marg__head">{{ .Site.Data.socials.title | default "Elsewhere" }}</h3>
+  <h3 class="marg__head">{{ hugo.Data.socials.title | default "Elsewhere" }}</h3>
   <div class="elsewhere">
-    {{ range .Site.Data.socials.list }}
+    {{ range hugo.Data.socials.list }}
       {{ range . }}
         <a href="{{ .url }}" target="_blank" rel="noopener" title="{{ .name }}">{{ .name }}</a>
       {{ end }}

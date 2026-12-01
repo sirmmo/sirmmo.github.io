@@ -1,7 +1,7 @@
 <div class="marg">
-  <h3 class="marg__head">{{ .Site.Data.activism.title | default "Affiliations" }}</h3>
+  <h3 class="marg__head">{{ hugo.Data.activism.title | default "Affiliations" }}</h3>
   <ul class="marg__list">
-    {{ range .Site.Data.activism.list }}
+    {{ range hugo.Data.activism.list }}
       <li>
         <span class="marg__entity">{{ .entity }}</span>
         {{ with .role }}<span class="marg__role">{{ . }}</span>{{ end }}

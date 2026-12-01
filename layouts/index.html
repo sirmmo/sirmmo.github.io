@@ -18,7 +18,7 @@
       {{ partial "annex-pointer.html" (dict "Site" .Site "id" "projects") }}
     </section>
 
-    {{ if .Site.Data.playables.list }}
+    {{ if hugo.Data.playables.list }}
     <section class="section reveal reveal--delay-2" aria-labelledby="plays-title">
       <div class="section__head">
         <span class="section__num">§ II</span>
@@ -30,7 +30,7 @@
     </section>
     {{ end }}
 
-    {{ if .Site.Data.recent_tools.list }}
+    {{ if hugo.Data.recent_tools.list }}
     <section class="section reveal reveal--delay-2" aria-labelledby="recents-title">
       <div class="section__head">
         <span class="section__num">§ III</span>
@@ -73,7 +73,7 @@
       </div>
     </section>
 
-    {{ if .Site.Data.projects.list_past }}
+    {{ if hugo.Data.projects.list_past }}
     <section class="section" aria-labelledby="formerly-title">
       <div class="section__head">
         <span class="section__num">§ VII</span>

@@ -1,5 +1,5 @@
 <div class="works">
-  {{ range $i, $p := .Site.Data.projects.list }}
+  {{ range $i, $p := hugo.Data.projects.list }}
     <article class="work">
       <span class="work__num">№ {{ printf "%02d" (add $i 1) }}</span>
       <div class="work__body">

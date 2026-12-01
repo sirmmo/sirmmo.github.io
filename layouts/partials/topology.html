@@ -1,4 +1,4 @@
-{{ $t := .Site.Data.topology }}
+{{ $t := hugo.Data.topology }}
 {{ $nodes := $t.nodes }}
 <div class="topology">
   {{ with $t.intro }}<p class="topology__intro">{{ . }}</p>{{ end }}
