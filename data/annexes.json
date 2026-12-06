@@ -15,6 +15,14 @@
             "title": "The board game collection, synced daily from BoardGameGeek",
             "pointer_link": "the shelf",
             "pointer": "These are the games I make. The ones I play are on"
+        },
+        {
+            "id": "wavedash",
+            "label": "Wavedash",
+            "href": "https://wavedash.com/teams/sirmmo",
+            "title": "My games on Wavedash, with achievements and saves",
+            "pointer": "The whole collection, playable with achievements, is",
+            "pointer_link": "on Wavedash"
         }
     ]
 }

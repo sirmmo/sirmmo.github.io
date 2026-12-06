@@ -26,6 +26,7 @@
         <span class="section__rule" aria-hidden="true"></span>
       </div>
       {{ partial "playables.html" . }}
+      {{ partial "annex-pointer.html" (dict "Site" .Site "id" "wavedash") }}
       {{ partial "annex-pointer.html" (dict "Site" .Site "id" "games") }}
     </section>
     {{ end }}
