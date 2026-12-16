@@ -1,4 +1,9 @@
 {{ define "main" }}
+<script>
+  // Chord's site moved to its own organization: every old ingmmo.com/chord/… link
+  // lands on the same page there.
+  if (/^\/chord(\/|$)/.test(location.pathname)) location.replace('https://chord-browser.github.io' + location.pathname + location.search + location.hash);
+</script>
 <div class="notfound">
   <p class="notfound__code">404</p>
   <p class="notfound__msg">Off the map</p>
