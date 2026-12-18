@@ -10,10 +10,14 @@
   --paper-stain:  oklch(93% 0.018 75);
   --ink:          oklch(22% 0.025 60);
   --ink-faded:    oklch(40% 0.030 60);
-  --ink-quiet:    oklch(58% 0.025 65);
+  /* --ink-quiet is text (small metadata), so it must clear 4.5:1 on paper and
+     on the paper-stain hover rows; --ink-trace is the old, lighter value kept
+     for decorative strokes (contours, meta edges) that carry no text. */
+  --ink-quiet:    oklch(50% 0.025 65);
+  --ink-trace:    oklch(58% 0.025 65);
   --hairline:     oklch(72% 0.020 70);
   --cinnabar:     oklch(48% 0.180 30);
-  --cinnabar-mute: oklch(56% 0.140 30);
+  --cinnabar-mute: oklch(52% 0.110 30);
   --woodblock:    oklch(42% 0.080 145);
 
   --g-geo:        var(--cinnabar);
@@ -62,10 +66,11 @@
     --paper-stain:  oklch(22% 0.020 60);
     --ink:          oklch(89% 0.018 80);
     --ink-faded:    oklch(72% 0.020 70);
-    --ink-quiet:    oklch(54% 0.020 65);
+    --ink-quiet:    oklch(63% 0.020 65);
+    --ink-trace:    oklch(54% 0.020 65);
     --hairline:     oklch(38% 0.020 60);
     --cinnabar:     oklch(64% 0.160 30);
-    --cinnabar-mute: oklch(56% 0.130 30);
+    --cinnabar-mute: oklch(65% 0.090 30);
     --woodblock:    oklch(64% 0.100 145);
 
     --g-lang:       oklch(70% 0.080 70);
@@ -81,10 +86,11 @@
   --paper-stain:  oklch(22% 0.020 60);
   --ink:          oklch(89% 0.018 80);
   --ink-faded:    oklch(72% 0.020 70);
-  --ink-quiet:    oklch(54% 0.020 65);
+  --ink-quiet:    oklch(63% 0.020 65);
+  --ink-trace:    oklch(54% 0.020 65);
   --hairline:     oklch(38% 0.020 60);
   --cinnabar:     oklch(64% 0.160 30);
-  --cinnabar-mute: oklch(56% 0.130 30);
+  --cinnabar-mute: oklch(65% 0.090 30);
   --woodblock:    oklch(64% 0.100 145);
 
   --g-lang:       oklch(70% 0.080 70);
@@ -770,7 +776,7 @@ a:focus-visible {
   color: var(--cinnabar-mute);
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  font-size: 10px;
+  font-size: 11px;
 }
 .recent__owner {
   display: inline-block;
@@ -877,7 +883,7 @@ a:focus-visible {
 .marg__list li { display: flex; gap: var(--space-xs); align-items: baseline; }
 .marg__role {
   font-family: var(--serif);
-  font-size: 10px;
+  font-size: 11px;
   font-variant: small-caps;
   letter-spacing: 0.16em;
   color: var(--cinnabar-mute);
@@ -1147,7 +1153,7 @@ a:focus-visible {
   color: var(--cinnabar-mute);
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  font-size: 10px;
+  font-size: 11px;
 }
 .stack__item {
   position: relative;
@@ -1207,7 +1213,7 @@ a:focus-visible {
   overflow: visible;
 }
 .topology__contour {
-  stroke: var(--ink-quiet);
+  stroke: var(--ink-trace);
   stroke-width: 0.5;
   fill: none;
   opacity: 0.18;
@@ -1222,7 +1228,7 @@ a:focus-visible {
   opacity: 0.75;
 }
 .topology__edge--meta {
-  stroke: var(--ink-quiet);
+  stroke: var(--ink-trace);
   stroke-width: 0.6;
   stroke-dasharray: 3 3;
   opacity: 0.55;
@@ -1305,7 +1311,7 @@ a:focus-visible {
 .topology__swatch--ops      { background: var(--g-ops); }
 .topology__swatch--allied {
   background: var(--paper);
-  border: 1px solid var(--ink-quiet);
+  border: 1px solid var(--ink-trace);
 }
 .topology__legend-arch {
   font-family: var(--serif);
@@ -1533,7 +1539,7 @@ a:focus-visible {
 .door:focus-within { border-color: var(--cinnabar); background: var(--paper-stain); }
 .door__audience {
   font-family: var(--serif);
-  font-size: 10px;
+  font-size: 11px;
   font-variant: small-caps;
   letter-spacing: 0.2em;
   font-weight: 600;
@@ -1555,7 +1561,7 @@ a.door__label:hover { color: var(--cinnabar); }
 .door__label--todo { color: var(--ink-quiet); }
 .door__soon {
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-quiet);
