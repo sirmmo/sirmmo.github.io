@@ -30,6 +30,9 @@
 
   --serif: 'Eczar', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
   --sans:  'Karla', 'Helvetica Neue', system-ui, -apple-system, sans-serif;
+  /* Eczar ships no italic (and no small caps); the browser would slant the
+     roman. Anything set in italic uses Karla's true italic instead. */
+  --italic: 'Karla', 'Helvetica Neue', system-ui, sans-serif;
   --mono:  'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --space-2xs: 4px;
@@ -363,24 +366,29 @@ a:focus-visible {
 .section__head {
   display: flex;
   align-items: baseline;
-  gap: var(--space-sm);
+  gap: var(--space-md);
+  margin-bottom: var(--space-xs);
 }
+/* The § numeral stays a small cinnabar mark; the title is the heading.
+   Section titles sit one scale step above item titles (--text-xl) and
+   well below the masthead, so the page reads plate → entry → body. */
 .section__num {
   font-family: var(--serif);
-  font-size: 11px;
-  font-variant: small-caps;
-  letter-spacing: 0.22em;
+  font-size: var(--text-sm);
+  letter-spacing: 0.12em;
   color: var(--cinnabar);
   font-weight: 600;
+  flex: 0 0 auto;
 }
 .section__title {
   font-family: var(--serif);
-  font-size: var(--text-sm);
-  font-variant: small-caps;
-  letter-spacing: 0.22em;
+  font-size: clamp(2.1rem, 1.6rem + 1.2vw, var(--text-2xl));
+  line-height: 1.1;
+  letter-spacing: -0.01em;
   font-weight: 600;
   color: var(--ink);
-  flex: 0 0 auto;
+  flex: 0 1 auto;
+  text-wrap: balance;
 }
 .section__rule {
   flex: 1 1 auto;
@@ -996,7 +1004,7 @@ a:focus-visible {
 .dispatches__empty {
   font-style: italic;
   color: var(--ink-faded);
-  font-family: var(--serif);
+  font-family: var(--italic);
   font-size: var(--text-sm);
 }
 
@@ -1188,10 +1196,10 @@ a:focus-visible {
 
 /* Topology — logic map of the practice */
 .topology {
-  margin-top: var(--space-2xl);
+  margin-top: 0;
 }
 .topology__intro {
-  font-family: var(--serif);
+  font-family: var(--italic);
   font-style: italic;
   font-size: var(--text-md);
   line-height: 1.55;
@@ -1270,7 +1278,7 @@ a:focus-visible {
   letter-spacing: 0.02em;
 }
 .topology__node--arch .topology__node-label {
-  font-family: var(--serif);
+  font-family: var(--italic);
   font-style: italic;
   font-size: 13.5px;
   font-weight: 500;
@@ -1314,7 +1322,7 @@ a:focus-visible {
   border: 1px solid var(--ink-trace);
 }
 .topology__legend-arch {
-  font-family: var(--serif);
+  font-family: var(--italic);
   font-style: italic;
   font-size: var(--text-sm);
   text-transform: none;
@@ -1363,7 +1371,7 @@ a:focus-visible {
   color: var(--ink);
 }
 .thesis__subtitle {
-  font-family: var(--serif);
+  font-family: var(--italic);
   font-style: italic;
   font-size: var(--text-lg);
   line-height: 1.4;
@@ -1418,6 +1426,7 @@ a:focus-visible {
 .thesis__body blockquote {
   border-left: 2px solid var(--cinnabar);
   padding-left: var(--space-lg);
+  font-family: var(--italic);
   font-style: italic;
   color: var(--ink-faded);
 }
@@ -1452,8 +1461,16 @@ a:focus-visible {
   background: var(--hairline);
   margin-block: var(--space-xl);
 }
+/* Inline emphasis inside Eczar text switches to Karla italic too; inside
+   a blockquote (already italic) it flips back upright, as print does. */
+:where(.thesis__body, .lede__body, .manifesto) :is(em, i, cite) {
+  font-family: var(--italic);
+  font-style: italic;
+  font-weight: 500; /* Karla's lighter colour would otherwise fade next to Eczar */
+}
+.thesis__body blockquote :is(em, i, cite) { font-style: normal; }
 .thesis__body figure figcaption {
-  font-family: var(--serif);
+  font-family: var(--italic);
   font-style: italic;
   font-size: var(--text-sm);
   color: var(--ink-faded);
