@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "ingmmo-projects",
+      "type": "skill-md",
+      "description": "Look up Marco Montanari's projects, services, games, repositories and MCP servers, and how they connect.",
+      "url": "https://ingmmo.com/.well-known/agent-skills/ingmmo-projects/SKILL.md",
+      "digest": "sha256:315951d7a017ba2580d2da5b7c1cce45adb226967095ac7e36dedc0d7237a705"
+    }
+  ]
+}
