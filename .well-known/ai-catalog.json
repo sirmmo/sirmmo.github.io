@@ -1,0 +1,64 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Marco Montanari · ingmmo.com",
+    "identifier": "did:web:ingmmo.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:ingmmo.com:rpg-schema:mcp",
+      "displayName": "RPG-Schema MCP server",
+      "type": "application/mcp-server-card+json",
+      "data": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+        "name": "org.rpg-schema/mcp",
+        "version": "2.14.5",
+        "description": "OntoRAG catalog of RPG-Schema, the roleplaying-game RDF schema, and related ontologies",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.rpg-schema.org/mcp"
+          }
+        ]
+      },
+      "representativeQueries": [
+        "which RDF classes describe a tabletop roleplaying game character",
+        "find the RPG-Schema property for a creature's challenge rating",
+        "map a D&D 5e stat block onto a shared ontology"
+      ]
+    },
+    {
+      "identifier": "urn:air:ingmmo.com:tcg-schema:mcp",
+      "displayName": "TCG-Schema MCP server",
+      "type": "application/mcp-server-card+json",
+      "data": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+        "name": "org.tcg-schema/mcp",
+        "version": "2.14.5",
+        "description": "OntoRAG catalog of TCG-Schema, the card-game RDF schema, and related ontologies",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.tcg-schema.org/mcp"
+          }
+        ]
+      },
+      "representativeQueries": [
+        "which classes describe a trading card and its set",
+        "find the TCG-Schema property for a card's cost",
+        "model a collectible card game deck in RDF"
+      ]
+    },
+    {
+      "identifier": "urn:air:ingmmo.com:projects",
+      "displayName": "Project registry",
+      "type": "text/html",
+      "url": "https://ingmmo.com/projects/",
+      "representativeQueries": [
+        "what open-source projects does Marco Montanari maintain",
+        "which of his games are built on the Lilienstern engine",
+        "show the Open History Map ecosystem"
+      ]
+    }
+  ]
+}
