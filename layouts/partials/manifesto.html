@@ -7,7 +7,7 @@
 {{ $theses := where .Site.RegularPages "Section" "thesis" }}
 {{ with $theses }}
   {{ $latest := index (.ByDate.Reverse) 0 }}
-  <section class="manifesto reveal" aria-labelledby="manifesto-title">
+  <section class="manifesto reveal reveal--delay-1" aria-labelledby="manifesto-title">
     <div class="section__head">
       <span class="section__num" aria-hidden="true">✦</span>
       <h2 id="manifesto-title" class="section__title">Thesis</h2>

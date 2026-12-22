@@ -355,6 +355,9 @@ a:focus-visible {
   row-gap: var(--space-3xl);
 }
 
+/* The masthead's rule needs air before the first block (now the About lede). */
+.masthead + .body { margin-top: var(--space-2xl); }
+
 /* Section markers */
 .section {
   display: grid;

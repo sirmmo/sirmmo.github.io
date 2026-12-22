@@ -6,7 +6,7 @@ subtitle: "Why LLMs are quietly making vendor lock-in a bad business decision"
 canonical: "https://ingmmo.com/thesis/the-lever/"
 
 # Homepage manifesto teaser. Auto-generated to match the essay; edit freely.
-summary_lede: "For thirty years, lock-in was just math: connecting two systems was expensive, so walling off your data paid. Large language models quietly broke that math — they're not the engine that does the work but the lever that makes connection nearly free, and once connection is cheap the walled garden flips from the safe bet to the expensive mistake. The question is no longer whether you can afford to connect; it's whether you can afford not to."
+summary_lede: "For thirty years, lock-in was just math: connecting two systems was expensive, so walling off your data paid. Large language models broke that math. They're not the engine that does the work; they're the lever that makes connecting nearly free, and that turns the walled garden into the expensive mistake."
 
 doors:
   - audience: studios
