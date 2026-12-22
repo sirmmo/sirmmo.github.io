@@ -380,6 +380,14 @@ a:focus-visible {
   font-weight: 600;
   flex: 0 0 auto;
 }
+/* Section numbers come from a counter, not the templates: sections that are
+   switched off in data (games, recent entries, formerly, teaching) drop out
+   of the sequence instead of leaving a gap or a duplicate §. */
+.body { counter-reset: plate-section; }
+.section__num--count::before {
+  counter-increment: plate-section;
+  content: "§\00a0" counter(plate-section, upper-roman);
+}
 .section__title {
   font-family: var(--serif);
   font-size: clamp(2.1rem, 1.6rem + 1.2vw, var(--text-2xl));
@@ -1020,13 +1028,35 @@ a:focus-visible {
   color: var(--ink);
   line-height: 1.55;
 }
-.support__buttons {
+.support__links {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--space-sm);
+}
+.support__item {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-md);
-  align-items: center;
+  align-items: baseline;
+  gap: var(--space-2xs) var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--hairline);
 }
-.support__buttons iframe { vertical-align: middle; }
+.support__link {
+  font-family: var(--serif);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink);
+  border-bottom: 0; /* the row rule below already underlines it, as in Dispatches */
+}
+.support__link:hover,
+.support__link:focus-visible { color: var(--cinnabar); }
+.support__arrow { margin-left: 0.3em; color: var(--cinnabar); font-weight: 400; }
+.support__note {
+  font-size: var(--text-sm);
+  color: var(--ink-faded);
+}
 
 /* Footer */
 .footer {
